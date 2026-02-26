@@ -96,5 +96,7 @@ By completing this project, you will understand how computers learn visual patte
 ---
 
 ## 👨‍💻 Author
+
 Tejesh Yewale
+
 Student Deep Learning Practice Project
